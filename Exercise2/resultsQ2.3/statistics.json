@@ -1,0 +1,34 @@
+{
+  "JDBC Request" : {
+    "transaction" : "JDBC Request",
+    "sampleCount" : 6482965,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 0.9413518351556157,
+    "medianResTime" : 0.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 65916.0,
+    "pct1ResTime" : 1.0,
+    "pct2ResTime" : 1.0,
+    "pct3ResTime" : 1.0,
+    "throughput" : 16709.79240876966,
+    "receivedKBytesPerSec" : 505.8628561248628,
+    "sentKBytesPerSec" : 0.0
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 6482965,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 0.9413518351556157,
+    "medianResTime" : 0.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 65916.0,
+    "pct1ResTime" : 1.0,
+    "pct2ResTime" : 1.0,
+    "pct3ResTime" : 1.0,
+    "throughput" : 16709.79240876966,
+    "receivedKBytesPerSec" : 505.8628561248628,
+    "sentKBytesPerSec" : 0.0
+  }
+}
